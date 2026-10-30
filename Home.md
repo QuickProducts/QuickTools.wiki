@@ -4,13 +4,13 @@
 
 **Быстрые действия для файлов — прямо вокруг курсора.**
 
-QuickTools — фоновая утилита Windows с круговым меню, локальной конвертацией и собственным установщиком. Версия **0.4.2 preview**.
+QuickTools — фоновая утилита Windows с круговым меню, локальной конвертацией и собственным установщиком. Текущая версия: **0.4.2 preview**.
 
 | Начать | Разобраться | Разрабатывать |
 |---|---|---|
-| [Установка](Installation) | [Форматы](Formats) | [Архитектура](Architecture) |
-| [Управление](Usage) | [Решение проблем](Troubleshooting) | [Сборка](Development) |
+| [Установка](Installation) | [Форматы и ограничения](Formats) | [Архитектура](Architecture) |
+| [Управление](Usage) | [Решение проблем](Troubleshooting) | [Сборка проекта](Development) |
 
-[Скачать](https://github.com/QuickProducts/QuickTools/releases/tag/v0.4.2) · [Исходники](https://github.com/QuickProducts/QuickTools) · [Сообщить об ошибке](https://github.com/QuickProducts/QuickTools/issues)
+[Скачать установщик](https://github.com/QuickProducts/QuickTools/releases/tag/v0.4.2) · [Исходники](https://github.com/QuickProducts/QuickTools) · [Сообщить об ошибке](https://github.com/QuickProducts/QuickTools/issues)
 
-Обработка выполняется локально. Для первоначальной загрузки выбранных движков нужен интернет. Это предварительная версия; ограничения описаны на странице форматов.
+Конвертация выполняется на компьютере. Для первоначальной загрузки выбранных движков нужен интернет. Это предварительная версия: неподдерживаемые документы, DRM и повреждённые файлы могут не конвертироваться.
